@@ -11,19 +11,19 @@ let seconds = 0;
 let timerInterval = null; 
 
 function formatTime(value) {
-return value < 10 ? '0' + value : value;
+  return value < 10 ? '0' + value : value;
 }
 
 function updateTimer() {
-seconds++; 
+  seconds++; 
 
 if (seconds === 60) {
-seconds = 0;
-minutes++; 
+  seconds = 0;
+  minutes++; 
 
  if (minutes === 60) {
-  minutes = 0;
-  hours++;
+   minutes = 0;
+   hours++;
   }
 }
 
